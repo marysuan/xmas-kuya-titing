@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Christmas Celebration – Suan Family</title>
+  <meta name="theme-color" content="#4a0509">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+  <noscript><style>.reveal,.mat img{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+  <!-- Reusable line-art and silhouettes -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="tree" viewBox="0 0 100 204">
+        <g fill="currentColor">
+          <path d="M50 0 L53 9 L62 12 L53 15 L50 24 L47 15 L38 12 L47 9Z"/>
+          <polygon points="50,14 63,54 37,54"/>
+          <polygon points="50,38 73,96 27,96"/>
+          <polygon points="50,74 83,142 17,142"/>
+          <polygon points="50,114 94,184 6,184"/>
+          <rect x="45" y="182" width="10" height="20"/>
+        </g>
+        <g fill="none" style="stroke:var(--wine)" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 6">
+          <path d="M37 78 Q51 88 66 76"/><path d="M30 114 Q52 128 74 110"/><path d="M20 160 Q52 180 86 154"/>
+        </g>
+      </symbol>
+      <symbol id="flake" viewBox="-20 -20 40 40">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <path d="M0 0V-18M0-10L-5-15M0-10L5-15"/><path d="M0 0V-18M0-10L-5-15M0-10L5-15" transform="rotate(60)"/>
+          <path d="M0 0V-18M0-10L-5-15M0-10L5-15" transform="rotate(120)"/><path d="M0 0V-18M0-10L-5-15M0-10L5-15" transform="rotate(180)"/>
+          <path d="M0 0V-18M0-10L-5-15M0-10L5-15" transform="rotate(240)"/><path d="M0 0V-18M0-10L-5-15M0-10L5-15" transform="rotate(300)"/>
+        </g>
+      </symbol>
+      <symbol id="bauble" viewBox="0 0 50 100">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+          <path d="M25 0V28"/><rect x="20" y="28" width="10" height="7"/><circle cx="25" cy="63" r="27"/>
+          <path d="M3 56Q25 66 47 56M4 71Q25 81 46 71"/>
+        </g>
+      </symbol>
+      <symbol id="scene" viewBox="0 0 400 60" preserveAspectRatio="none">
+        <path d="M0 24Q20 8 42 22T86 20T130 24T172 14T214 24T258 16T300 24T342 14T400 20V60H0Z" fill="currentColor"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="snow" id="snow" aria-hidden="true"></div>
+
+  <!-- 1. OPENING COVER -->
+  <header class="cover" id="top">
+    <svg class="hang h1" aria-hidden="true"><use href="#bauble"/></svg>
+    <svg class="hang h2" aria-hidden="true"><use href="#bauble"/></svg>
+    <svg class="flk f1" aria-hidden="true"><use href="#flake"/></svg>
+    <svg class="flk f2" aria-hidden="true"><use href="#flake"/></svg>
+
+    <div class="cover-body">
+      <h1><span class="t-script">Christmas</span><span class="t-serif">CELEBRATION</span></h1>
+      <p class="subtitle">“A Season of Family, Love &amp; Giving”</p>
+      <p class="date"><span>DECEMBER 28, 2026</span></p>
+    </div>
+
+    <a class="scroll-hint" href="#letter">SCROLL TO EXPLORE<span class="chev"></span></a>
+
+    <div class="scene" aria-hidden="true">
+      <svg class="t t1"><use href="#tree"/></svg><svg class="t t2"><use href="#tree"/></svg><svg class="t t3"><use href="#tree"/></svg>
+      <svg class="t t4"><use href="#tree"/></svg><svg class="t t5"><use href="#tree"/></svg>
+      <svg class="bank" preserveAspectRatio="none"><use href="#scene"/></svg>
+    </div>
+  </header>
+
+  <!-- 2. SOLICITATION LETTER -->
+  <section class="sec letter-sec" id="letter">
+    <div class="container narrow">
+      <article class="letter reveal">
+        <svg class="l-flake" aria-hidden="true"><use href="#flake"/></svg>
+        <p class="dear">Dear Ate Honey,</p>
+        <p>Warm greetings!</p>
+        <p>In celebration of this joyful Christmas season, we are organizing a Christmas Family Party on December 28, 2026.</p>
+        <p>In line with this, we would like to humbly ask for your kind support through a cash contribution of any amount to help make our celebration more meaningful and memorable. Any amount or contribution will be greatly appreciated.</p>
+        <p>Thank you so much for your kindness and generosity. May God bless you abundantly, and may you have a Merry Christmas and a prosperous New Year!</p>
+        <p class="resp">Respectfully yours,</p>
+        <p class="from">Suan Family</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. ELEVEN FAMILY PHOTO FRAMES -->
+  <section class="sec gallery" id="memories">
+    <div class="container">
+      <svg class="sep-flake reveal" aria-hidden="true"><use href="#flake"/></svg>
+      <h2 class="script reveal">A Christmas Filled With Family, Love &amp; Memories</h2>
+      <div class="grid">
+        <figure class="frame reveal"><div class="mat" data-path="images/family-1.jpg"><img src="images/family-1.jpg" alt="Suan family photo 1" decoding="async"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-2.jpg"><img src="images/family-2.jpg" alt="Suan family photo 2" decoding="async"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-3.jpg"><img src="images/family-3.jpg" alt="Suan family photo 3" decoding="async"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-4.jpg"><img src="images/family-4.jpg" alt="Suan family photo 4" decoding="async"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-5.jpg"><img src="images/family-5.jpg" alt="Suan family photo 5" decoding="async"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-6.jpg"><img src="images/family-6.jpg" alt="Suan family photo 6" decoding="async"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-7.jpg"><img src="images/family-7.jpg" alt="Suan family photo 7" decoding="async"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-8.jpg"><img src="images/family-8.jpg" alt="Suan family photo 8" decoding="async"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-9.jpg"><img src="images/family-9.jpg" alt="Suan family photo 9" decoding="async"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-10.jpg"><img src="images/family-10.jpg" alt="Suan family photo 10" decoding="async"></div></figure>
+        <figure class="frame reveal"><div class="mat" data-path="images/family-11.jpg"><img src="images/family-11.jpg" alt="Suan family photo 11" decoding="async"></div></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. GCASH CONTRIBUTION -->
+  <section class="sec gcash" id="gcash">
+    <div class="container narrow">
+      <svg class="sep-flake reveal" aria-hidden="true"><use href="#flake"/></svg>
+      <h2 class="title reveal">SHARE YOUR CHRISTMAS BLESSINGS</h2>
+      <p class="intro reveal">For those who wish to extend their support, you may send your contribution through GCash. Any amount, big or small, is sincerely appreciated. Thank you for being part of our family's Christmas celebration, even from afar!</p>
+
+      <div class="pay reveal">
+        <p class="label">GCASH NUMBER</p>
+        <p class="number" id="gnum">09923944129</p>
+        <button type="button" class="copy" id="copyBtn">Copy Number</button>
+        <div class="rule"></div>
+        <p class="label">SCAN TO SEND YOUR CONTRIBUTION</p>
+        <div class="qr"><img src="images/gcash-qr.png" alt="GCash QR code for contributions"></div>
+        <p class="hint">Scan the QR code using your GCash app or manually enter the GCash number above to send your contribution.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. FINAL CLOSING -->
+  <footer class="sec closing" id="closing">
+    <svg class="hang h1" aria-hidden="true"><use href="#bauble"/></svg>
+    <svg class="hang h2" aria-hidden="true"><use href="#bauble"/></svg>
+    <div class="container narrow">
+      <svg class="sep-flake reveal" aria-hidden="true"><use href="#flake"/></svg>
+      <p class="reveal">May this Christmas bring our family more reasons to smile, more memories to treasure, and more blessings to share.</p>
+      <p class="reveal">No matter how far apart we may be, the love of family will always bring us together.</p>
+      <h2 class="merry reveal">MERRY CHRISTMAS!</h2>
+      <p class="with reveal">With love,</p>
+      <p class="sign reveal">Suan Family</p>
+    </div>
+    <div class="scene" aria-hidden="true">
+      <svg class="t t1"><use href="#tree"/></svg><svg class="t t2"><use href="#tree"/></svg><svg class="t t3"><use href="#tree"/></svg>
+      <svg class="t t4"><use href="#tree"/></svg><svg class="t t5"><use href="#tree"/></svg>
+      <svg class="bank" preserveAspectRatio="none"><use href="#scene"/></svg>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
